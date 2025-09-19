@@ -1,0 +1,62 @@
+[
+  {
+    "id": "post1",
+    "imageUrl": "https://picsum.photos/seed/post1/300/400",
+    "title": "说一下你们的实习工资让我死心",
+    "content": "刚拿到前端实习offer，月薪4k在一线城市够活吗？求前辈们分享薪资水平～",
+    "authorId": "author1",
+    "tagIds": ["tag6"],
+    "likes": 42,
+    "comments": 18,
+    "collections": 9,
+    "createdAt": "2024-05-10T14:30:00"
+  },
+  {
+    "id": "post2",
+    "imageUrl": "https://picsum.photos/seed/post2/300/400",
+    "title": "一加13和小米15Pro的长焦差距很大吗？",
+    "content": "纠结这两款手机，主要用来拍风景，有没有实测过的朋友分享下长焦效果？",
+    "authorId": "author2",
+    "tagIds": ["tag1"],
+    "likes": 386,
+    "comments": 124,
+    "collections": 89,
+    "createdAt": "2024-05-09T09:15:00"
+  },
+  {
+    "id": "post3",
+    "imageUrl": "https://picsum.photos/seed/post3/300/400",
+    "title": "广州大学历年经费预算情况具象化了",
+    "content": "整理了近5年广大学费、科研经费数据，附可视化图表，供学弟学妹参考～",
+    "authorId": "author3",
+    "tagIds": ["tag1"],
+    "likes": 365,
+    "comments": 78,
+    "collections": 156,
+    "createdAt": "2024-05-08T16:40:00"
+  },
+  {
+    "id": "post4",
+    "imageUrl": "https://picsum.photos/seed/post4/300/400",
+    "title": "真的很喜欢这个系列 感觉生活都积极向上了",
+    "content": "分享最近看的治愈系插画，每次心情不好看一眼就会变好～",
+    "authorId": "author4",
+    "tagIds": ["tag1", "tag7"],
+    "likes": 2169,
+    "comments": 321,
+    "collections": 589,
+    "createdAt": "2024-05-07T11:20:00"
+  },
+  {
+    "id": "post5",
+    "imageUrl": "https://picsum.photos/seed/post5/300/400",
+    "title": "前端实习必备的3个工具，效率提升100%",
+    "content": "1. VSCode插件：ESLint+Prettier 2. 接口调试：Postman 3. 原型查看：Figma，亲测好用！",
+    "authorId": "author1",
+    "tagIds": ["tag6"],
+    "likes": 189,
+    "comments": 56,
+    "collections": 123,
+    "createdAt": "2024-05-06T19:05:00"
+  }
+]

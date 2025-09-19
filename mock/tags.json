@@ -1,0 +1,10 @@
+[
+  { "id": "tag1", "name": "推荐", "count": 1280, "isActive": true },
+  { "id": "tag2", "name": "穿搭", "count": 890, "isActive": false },
+  { "id": "tag3", "name": "美食", "count": 650, "isActive": false },
+  { "id": "tag4", "name": "彩妆", "count": 520, "isActive": false },
+  { "id": "tag5", "name": "影视", "count": 480, "isActive": false },
+  { "id": "tag6", "name": "职场", "count": 320, "isActive": false },
+  { "id": "tag7", "name": "情感", "count": 760, "isActive": false },
+  { "id": "tag8", "name": "家居", "count": 290, "isActive": false }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "author1",
+    "name": "年糕不糕冷",
+    "avatarUrl": "https://picsum.photos/seed/author1/48/48",
+    "bio": "前端实习ing | 记录职场日常",
+    "followers": 243,
+    "following": 89
+  },
+  {
+    "id": "author2",
+    "name": "天之饺子",
+    "avatarUrl": "https://picsum.photos/seed/author2/48/48",
+    "bio": "数码爱好者 | 测评小能手",
+    "followers": 1256,
+    "following": 156
+  },
+  {
+    "id": "author3",
+    "name": "广州大学卡卡祖",
+    "avatarUrl": "https://picsum.photos/seed/author3/48/48",
+    "bio": "广大学子 | 校园生活分享",
+    "followers": 892,
+    "following": 98
+  },
+  {
+    "id": "author4",
+    "name": "吃豆秀全zz",
+    "avatarUrl": "https://picsum.photos/seed/author4/48/48",
+    "bio": "治愈系内容创作者 | 热爱生活",
+    "followers": 5689,
+    "following": 321
+  }
+]
